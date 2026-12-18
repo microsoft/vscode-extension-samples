@@ -37,7 +37,7 @@ The `scripts`-section of the [`package.json`](./package.json)-file has entries f
 
 ### Launching and debugging
 
-To run the extension use F5, as always. The launch configuration in [`.vscode/extensions.json`](./.vscode/extensions.json) will use build tasks defined in [`.vscode/launch.json`](./.vscode/launch.json) that will create a separate terminal for the `esbuild` and `tsc` watch tasks.
+To run the extension use F5, as always. The launch configuration in [`.vscode/launch.json`](./.vscode/launch.json) will use build tasks defined in [`.vscode/tasks.json`](./.vscode/tasks.json) that will create a separate terminal for each of the `esbuild` and `tsc` watch tasks. By default, both run in the same terminal group in the Terminal panel, which the tasks do not bring to the front, so open the panel to see their output.
 
 The `esbuild` task relies on esbuild problem matcher that is defined by the extension [`connor4312.esbuild-problem-matchers`](https://marketplace.visualstudio.com/items?itemName=connor4312.esbuild-problem-matchers). This extension needs to be installed for the launch to complete.
 
